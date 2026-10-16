@@ -4,7 +4,7 @@
 <!--                    JARVIS BOOT SEQUENCE                  -->
 <!-- ========================================================= -->
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=24&duration=2800&pause=900&color=FF3D00&center=true&vCenter=true&width=700&lines=JARVIS+SYSTEM+INITIALIZING...;WELCOME+TO+SOHAM+ROY'S+PROFILE;STARK+TECHNOLOGY+ONLINE;ARC+REACTOR+ONLINE+%E2%9A%A1;DEVELOPER+PROTOCOL+ACTIVATED" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=24&duration=2800&pause=900&color=FF3D00&center=true&vCenter=true&width=700&lines=JARVIS+SYSTEM+INITIALIZING...;WELCOME+TO+SOHAM+ROY'S+PROFILE;ROY+TECHNOLOGY+ONLINE;ARC+REACTOR+ONLINE+%E2%9A%A1;DEVELOPER+PROTOCOL+ACTIVATED" />
 
 <br/>
 
