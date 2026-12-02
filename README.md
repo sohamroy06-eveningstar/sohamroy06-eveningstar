@@ -1,8 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Soham%20Roy&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Frontend%20%2F%20Full-Stack%20Developer&descAlignY=58&descSize=20" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Soham%20Roy&fontSize=60&fontColor=00F5D4&animation=fadeIn&fontAlignY=38&desc=Frontend%20%2F%20Full-Stack%20Developer&descAlignY=58&descSize=20&descColor=FFFFFF" width="100%" />
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=600&lines=%3E+Building+fast%2C+clean+web+apps;%3E+React+%7C+Next.js+%7C+TypeScript;%3E+Self-taught.+Always+shipping.;%3E+Open+to+work+%F0%9F%9A%80)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=00F5D4&center=true&vCenter=true&width=600&lines=%3E+Building+fast%2C+clean+web+apps;%3E+React+%7C+Next.js+%7C+TypeScript;%3E+Self-taught.+Always+shipping.;%3E+Open+to+work+%F0%9F%9A%80)](https://git.io/typing-svg)
 
 </div>
 
@@ -13,11 +13,10 @@
 ```js
 const soham = {
   role: "Frontend Developer Intern @ SolutionCrow",
-  freelance: "6+ months",
+  previously: "Freelance Frontend Dev (solutioncrow.com) · Nov 2025 – May 2026",
   location: "Bankura, West Bengal, India 🇮🇳",
-  stack: ["React", "Next.js", "TypeScript", "Tailwind CSS", "Node.js", "Express"],
+  focus: ["Responsive UI", "SEO-friendly pages", "API integration", "Clean architecture"],
   currentlyLearning: ["System Design", "DSA", "AI/ML basics"],
-  funFact: "Self-taught. Google + curiosity = skills.",
   status: "Open to opportunities ✅",
 };
 ```
@@ -26,22 +25,43 @@ const soham = {
 
 ### `~/tech-stack`
 
-<div align="center">
+**Languages**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
+
+**SDK & Frameworks**
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
+![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
 
-</div>
+**Tools & Technologies**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![NeonDB](https://img.shields.io/badge/NeonDB-00E599?style=for-the-badge&logo=neon&logoColor=black)
+![SQLite](https://img.shields.io/badge/SQLite3-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge&logo=fastapi&logoColor=white)
+![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
+![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=for-the-badge&logo=grpc&logoColor=white)
+![tRPC](https://img.shields.io/badge/tRPC-2596BE?style=for-the-badge&logo=trpc&logoColor=white)
+![AWS S3](https://img.shields.io/badge/AWS_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Bruno](https://img.shields.io/badge/Bruno-F4AA41?style=for-the-badge&logo=bruno&logoColor=black)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 ---
 
@@ -49,9 +69,23 @@ const soham = {
 
 | Project | Stack | Link |
 |---|---|---|
-| 🏥 **Mediform** — Healthcare appointment booking | React, Tailwind, Node, Postgres | [Live](https://mediform-one.vercel.app) |
-| 📝 **Blog Application** — Full-stack blog | HTML/CSS/JS, Node, Express, SQLite | Live on Render |
-| 👗 **LUXE** — Luxury fashion e-commerce UI | Vite, React | — |
+| 🏢 **SolutionCrow** — Company website, SEO-friendly, portfolio view | Next.js, Tailwind CSS | [Live](https://www.solutioncrow.com) |
+| 🏥 **Mediform** — Doctor appointment booking | React, Tailwind, Node, Express, PostgreSQL (NeonDB) | [Live](https://mediform-one.vercel.app) |
+| 🧘 **Yogasana Bharat** — Responsive landing page | Next.js, Tailwind CSS | Live |
+
+---
+
+### `~/contribution-snake` 🐍
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sohamroy06-eveningstar/sohamroy06-eveningstar/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sohamroy06-eveningstar/sohamroy06-eveningstar/output/github-snake.svg" />
+  <img alt="github contribution snake" src="https://raw.githubusercontent.com/sohamroy06-eveningstar/sohamroy06-eveningstar/output/github-snake-dark.svg" />
+</picture>
+
+</div>
 
 ---
 
@@ -62,8 +96,6 @@ const soham = {
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=sohamroy06-eveningstar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sohamroy06-eveningstar&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=sohamroy06-eveningstar&theme=tokyonight&hide_border=true&background=0d1117" />
-
 </div>
 
 ---
@@ -72,7 +104,7 @@ const soham = {
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-sohamroy--dev.vercel.app-38BDF8?style=for-the-badge&logo=vercel&logoColor=white)](https://sohamroy-dev.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-sohamroy--dev.vercel.app-00F5D4?style=for-the-badge&logo=vercel&logoColor=black)](https://sohamroy-dev.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-soham--roy06-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/soham-roy06)
 [![Email](https://img.shields.io/badge/Email-sohamroy699@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sohamroy699@gmail.com)
 
