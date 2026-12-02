@@ -4,22 +4,60 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=00F5D4&center=true&vCenter=true&width=600&lines=%3E+Building+fast%2C+clean+web+apps;%3E+React+%7C+Next.js+%7C+TypeScript;%3E+Self-taught.+Always+shipping.;%3E+Open+to+work+%F0%9F%9A%80)](https://git.io/typing-svg)
 
+<br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=sohamroy06-eveningstar&label=PROFILE%20VIEWS&color=00f5d4&style=for-the-badge)
+![Followers](https://img.shields.io/github/followers/sohamroy06-eveningstar?style=for-the-badge&logo=github&color=203a43&labelColor=0f2027)
+![Repos](https://img.shields.io/github/search/sohamroy06-eveningstar/sohamroy06-eveningstar?style=for-the-badge&label=&color=203a43&labelColor=0f2027)
+
 </div>
 
 ---
 
-### `~/about-me`
+### `$ neofetch`
 
-```js
-const soham = {
-  role: "Frontend Developer Intern @ SolutionCrow",
-  previously: "Freelance Frontend Dev (solutioncrow.com) · Nov 2025 – May 2026",
-  location: "Bankura, West Bengal, India 🇮🇳",
-  focus: ["Responsive UI", "SEO-friendly pages", "API integration", "Clean architecture"],
-  currentlyLearning: ["System Design", "DSA", "AI/ML basics"],
-  status: "Open to opportunities ✅",
-};
+<table>
+<tr>
+<td width="55%">
+
+```text
+soham@github
+────────────────────────────────────
+Role      Frontend Developer Intern
+Company   SolutionCrow
+Freelance Nov 2025 – May 2026
+Stack     React · Next.js · TypeScript
+Backend   Node · Express · PostgreSQL
+Cloud     AWS S3 · Vercel · NeonDB
+Location  Bankura, West Bengal, India
+Learning  System Design · DSA · AI/ML
+Status    Open to opportunities ✅
+────────────────────────────────────
+"Every second, I'm learning
+ something new."
 ```
+
+</td>
+<td width="45%" align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2500&pause=600&color=38BDF8&vCenter=true&multiline=true&width=320&height=170&lines=%24+whoami;soham+roy+%E2%80%94+frontend+dev;%24+cat+skills.txt;responsive+ui+%7C+seo+%7C+api;%24+git+commit+-m+%22ship+it%22;%5Bmain%5D+deployed+%F0%9F%9A%80" />
+
+</td>
+</tr>
+</table>
+
+---
+
+### `~/what-i-do`
+
+<table>
+<tr>
+<td align="center" width="25%">🎨<br/><b>Responsive UI</b><br/><sub>Mobile, tablet, desktop</sub></td>
+<td align="center" width="25%">🔍<br/><b>SEO-friendly</b><br/><sub>Pages that get found</sub></td>
+<td align="center" width="25%">🔌<br/><b>API Integration</b><br/><sub>REST, S3 uploads</sub></td>
+<td align="center" width="25%">🧱<br/><b>Clean Architecture</b><br/><sub>Reusable components</sub></td>
+</tr>
+</table>
 
 ---
 
@@ -93,8 +131,13 @@ const soham = {
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=sohamroy06-eveningstar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sohamroy06-eveningstar&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+<img height="180" src="https://raw.githubusercontent.com/sohamroy06-eveningstar/sohamroy06-eveningstar/main/profile-summary-card-output/tokyonight/0-profile-details.svg" />
+<img height="180" src="https://raw.githubusercontent.com/sohamroy06-eveningstar/sohamroy06-eveningstar/main/profile-summary-card-output/tokyonight/3-stats.svg" />
+<br/>
+<img height="180" src="https://raw.githubusercontent.com/sohamroy06-eveningstar/sohamroy06-eveningstar/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" />
+<img height="180" src="https://raw.githubusercontent.com/sohamroy06-eveningstar/sohamroy06-eveningstar/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
+<br/>
+<img height="180" src="https://raw.githubusercontent.com/sohamroy06-eveningstar/sohamroy06-eveningstar/main/profile-summary-card-output/tokyonight/4-productive-time.svg" />
 
 </div>
 
